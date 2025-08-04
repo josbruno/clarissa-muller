@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trechos - Clarissa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f0f7;
+      color: #333;
+      padding: 30px;
+      max-width: 700px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #b94e8b;
+      margin-bottom: 30px;
+    }
+    section {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #d4a6d4;
+      white-space: pre-line;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    h2 {
+      color: #f30082;
+      margin-bottom: 15px;
+    }
+    #texto {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ffd7ff;
+      margin-bottom: 20px;
+    }
+    #mostrarBtn {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #ffa5d8;
+      color: #ffc2e5;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Trechos de Clarissa</h1>
+
+  <section>
+    <h2>Garota Ideal</h2>
+    Veja bem, não vou te deixar aflito  
+    É pouco o que eu tenho pra falar  
+    É que eu deixei pedaços de mim em você  
+    Queria marcar pra poder buscar  
+
+    É chato de explicar  
+    A gente terminou antes de começar  
+    Parece que não aconteceu  
+    Então eu vou deixar pra lá
+  </section>
+
+  <section>
+    <h2>Papo Torto</h2>
+    Vê se pode esse teu papo torto  
+    Esse jeito de quem quer minha atenção  
+    Garota louca vira a minha cabeça  
+    Diz que sim e depois faz que não  
+
+    Eu tô muito é na tua onda  
+    Nesse caminho que é só perdição  
+    Que se dane essa tal de consequência  
+    É verdade, cê me tem na mão
+  </section>
+
+  <section>
+    <h2>Para-Raio</h2>
+    Pessoa non grata, caso de psiquiatra  
+    Para-raio de problema, prescrição é meu esquema  
+    Quem mandou vir com defeito  
+    Pra você não tem mais jeito  
+    Mas eu me acho tão normal
+  </section>
+
+  <section>
+    <h2>Bonita e Miserável</h2>
+    Gente boa, ela é insana  
+    Dá pra colocar assim  
+    Corre enquanto dá  
+    Não vai reclamar pra mim  
+
+    Tédio pelo menos não tem  
+    Comigo sempre vai ter emoção  
+    Daquelas boas que a gente sente  
+    Antes de entrar num furacão  
+
+    A melhor coisa que você já teve  
+    Igual a mim cê nunca vai achar  
+    A melhor coisa que você já teve  
+    Igual a mim cê nunca vai achar
+  </section>
+
+
+  <!-- VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <script>
+    let index = 1;
+    const palavras = document.querySelectorAll('#texto .palavra');
+    function mostrarProxima(){
+      if(index < palavras.length){
+        palavras[index].style.display = 'inline';
+        index++;
+      }
+    }
+  </script>
+
+</body>
+</html>
